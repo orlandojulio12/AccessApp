@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="AccessApp"
+        android:theme="@style/Theme.AccessApp">
+
+        <!-- SplashActivity - Primera pantalla -->
+        <activity
+            android:name="com.example.accessapp.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- LoginActivity -->
+        <activity
+            android:name="com.example.accessapp.LoginActivity"
+            android:exported="false" />
+
+        <!-- RegisterActivity -->
+        <activity
+            android:name="com.example.accessapp.RegisterActivity"
+            android:exported="false" />
+
+        <!-- MainActivity -->
+        <activity
+            android:name="com.example.accessapp.MainActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
