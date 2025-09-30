@@ -12,7 +12,7 @@ public class SplashActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_splash);
 
-        // Esperar 3 segundos y luego ir al login
+        // Esperar 5 segundos y luego ir al login
         new Handler().postDelayed(new Runnable() {
             @Override
             public void run() {
@@ -20,6 +20,6 @@ public class SplashActivity extends AppCompatActivity {
                 startActivity(intent);
                 finish();
             }
-        }, 3000);
+        }, 5000);
     }
 }

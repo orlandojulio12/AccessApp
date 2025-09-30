@@ -7,7 +7,6 @@
         android:label="AccessApp"
         android:theme="@style/Theme.AccessApp">
 
-        <!-- SplashActivity - Primera pantalla -->
         <activity
             android:name="com.example.accessapp.SplashActivity"
             android:exported="true">
@@ -17,19 +16,16 @@
             </intent-filter>
         </activity>
 
-        <!-- LoginActivity -->
         <activity
             android:name="com.example.accessapp.LoginActivity"
             android:exported="false" />
 
-        <!-- RegisterActivity -->
         <activity
             android:name="com.example.accessapp.RegisterActivity"
             android:exported="false" />
 
-        <!-- MainActivity -->
         <activity
-            android:name="com.example.accessapp.MainActivity"
+            android:name="com.example.accessapp.MenuActivity"
             android:exported="false" />
 
     </application>
